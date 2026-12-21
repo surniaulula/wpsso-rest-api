@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-Stable Tag: 3.4.0
+Stable Tag: 3.5.0
 
 Extends the WordPress REST API post, term, and user query results with an array of meta tags and Schema JSON-LD markup.
 
@@ -71,7 +71,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 3.5.0-rc.1 (2026/12/21)**
+**Version 3.5.0 (2026/12/21)**
 
 * **New Features**
 	* None.
@@ -84,7 +84,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 * **Requires At Least**
 	* PHP v7.4.33.
 	* WordPress v6.0.
-	* WPSSO Core v22.10.0-rc.1.
+	* WPSSO Core v22.10.0.
 
 **Version 3.4.0 (2026/12/20)**
 
@@ -118,7 +118,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 3.5.0-rc.1 =
+= 3.5.0 =
 
 (2026/12/21) Updated instantiation syntax for PHP 7/8+.
 
