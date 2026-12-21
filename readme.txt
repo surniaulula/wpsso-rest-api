@@ -71,12 +71,12 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 3.5.0-dev.1 (TBD)**
+**Version 3.5.0-rc.1 (2026/12/21)**
 
 * **New Features**
 	* None.
 * **Improvements**
-	* None.
+	* Updated instantiation syntax for PHP 7/8+.
 * **Bugfixes**
 	* None.
 * **Developer Notes**
@@ -84,7 +84,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 * **Requires At Least**
 	* PHP v7.4.33.
 	* WordPress v6.0.
-	* WPSSO Core v22.9.0.
+	* WPSSO Core v22.10.0-rc.1.
 
 **Version 3.4.0 (2026/12/20)**
 
@@ -118,9 +118,9 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 3.5.0-dev.1 =
+= 3.5.0-rc.1 =
 
-(TBD) None.
+(2026/12/21) Updated instantiation syntax for PHP 7/8+.
 
 = 3.4.0 =
 
