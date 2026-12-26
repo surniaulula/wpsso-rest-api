@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-Stable Tag: 3.5.0
+Stable Tag: 3.6.0
 
 Extends the WordPress REST API post, term, and user query results with an array of meta tags and Schema JSON-LD markup.
 
